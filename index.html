@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NthRep | AI STRENGTH COACH</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="./src/index.css" />
+  </head>
+  <body>
+    <header class="container" style="padding-top: var(--spacing-xl); padding-bottom: var(--spacing-md);">
+      <div class="flex justify-between items-center">
+        <div>
+          <p style="color: var(--color-on-surface-variant); font-size: 0.7rem; font-family: var(--font-display); letter-spacing: 0.2rem;">ENGINE_v1.0.4</p>
+          <h1 class="font-display" style="font-size: 2.5rem; line-height: 1;">Nth<br><span style="color: var(--color-primary);">Rep</span></h1>
+        </div>
+        <div id="ai-status" style="text-align: right;">
+          <div style="width: 8px; height: 8px; background: var(--color-secondary); display: inline-block; box-shadow: 0 0 10px var(--color-secondary);"></div>
+          <span style="font-size: 0.7rem; font-family: var(--font-display); margin-left: 5px;">AI CORE ONLINE</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="container" style="padding-bottom: 100px;">
+      <!-- Content will be injected here -->
+      <div id="dashboard-view" class="view">
+        <div class="coach-note">
+          <p class="coach-note-title">COMMUNICATION FROM: GEMINI_COACH_v3</p>
+          <p style="font-size: 0.9rem; font-weight: 500;">Welcome back. System initialized. Ready to log today's session. Data from last 3 workouts analyzed.</p>
+        </div>
+        
+        <div class="flex flex-col gap-md">
+          <h2 style="font-size: 1.2rem; margin-top: var(--spacing-md);">RECENT SESSIONS</h2>
+          <div id="workout-history-list">
+             <!-- History items -->
+             <div class="card card-active">
+               <div class="flex justify-between items-center">
+                 <span style="font-size: 0.8rem; font-weight: 600; color: var(--color-on-surface-variant);">16 APR 2026</span>
+                 <span style="font-size: 0.7rem; background: var(--color-secondary-container); color: var(--color-on-secondary); padding: 2px 6px;">FINISHED</span>
+               </div>
+               <h3 style="margin-top: 5px;">UPPER BODY B</h3>
+               <p style="font-size: 0.8rem; margin-top: 5px;">Bench Press, Row, Overhead Press</p>
+             </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="hud-tab-bar">
+      <div class="hud-tab active" data-view="dashboard">DASHBOARD</div>
+      <div class="hud-tab" data-view="logger">LOG SESSION</div>
+      <div class="hud-tab" data-view="history">HISTORY</div>
+      <div class="hud-tab" data-view="insights">AI INSIGHTS</div>
+    </nav>
+
+    <script type="module" src="./src/main.js"></script>
+
+    <!-- Onboarding Overlay -->
+    <div id="onboarding-overlay" class="overlay hidden">
+      <div class="modal">
+        <div class="modal-header">
+          <h2 class="font-display" style="font-size: 1rem; color: var(--color-on-surface-variant);">SYSTEM INITIALIZATION</h2>
+        </div>
+        <div class="modal-body">
+          <!-- Multi-step content injected here -->
+        </div>
+        <div class="modal-footer">
+          <!-- Dynamic buttons -->
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
